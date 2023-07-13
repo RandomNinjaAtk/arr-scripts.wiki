@@ -1,3 +1,3 @@
 Welcome to the arr-scripts wiki!
 
-This wiki is open for edits, please feel free to contribute information.
+This wiki is open to the public for edits, please feel free to contribute information....
